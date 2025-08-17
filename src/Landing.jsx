@@ -1,8 +1,9 @@
 import "./index.css";
+import FuzzyText from "./blocks/TextAnimations/FuzzyText/FuzzyText.jsx";
+  
 export default function Home() {
   return (
     <div className="bg-gray-900 text-white">
-      {/* HERO SECTION */}
       <section
         className="relative h-screen flex flex-col justify-center items-center text-center pt-20"
         style={{
@@ -12,14 +13,18 @@ export default function Home() {
         }}
       >
         <h1 className="text-9xl font-extrabold text-[#c1ff72] neon-glow">
+          <FuzzyText 
+            baseIntensity={0.2} 
+            hoverIntensity={0.5} 
+            enableHover={true}>
           CODECHEF
+          </FuzzyText>
         </h1>
         <h2 className="text-3xl mt-4 font-bold neon-glow">
           ZHCET CHAPTER
         </h2>
       </section>
 
-      {/* EXPLORE SECTION */}
       <section className="py-20 px-6">
         <h2 className="text-5xl text-[#c1ff72] text-center font-extrabold mb-12 neon-glow">
           EXPLORE
